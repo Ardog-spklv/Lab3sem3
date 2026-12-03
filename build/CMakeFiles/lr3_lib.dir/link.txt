@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblr3_lib.a CMakeFiles/lr3_lib.dir/src/AVLTree.cpp.o CMakeFiles/lr3_lib.dir/src/DoublyList.cpp.o CMakeFiles/lr3_lib.dir/src/ForwardList.cpp.o CMakeFiles/lr3_lib.dir/src/MyArray.cpp.o CMakeFiles/lr3_lib.dir/src/MyQueue.cpp.o CMakeFiles/lr3_lib.dir/src/MyStack.cpp.o CMakeFiles/lr3_lib.dir/src/MyHashTable.cpp.o CMakeFiles/lr3_lib.dir/src/Huffman.cpp.o
+/usr/bin/ranlib liblr3_lib.a

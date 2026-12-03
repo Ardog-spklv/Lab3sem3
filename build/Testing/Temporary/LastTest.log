@@ -1,0 +1,2460 @@
+Start testing: Dec 03 17:52 +07
+----------------------------------------------------------
+1/91 Testing: MyArray.EmptyOnCreate
+1/91 Test: MyArray.EmptyOnCreate
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyArray.EmptyOnCreate" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyArray.EmptyOnCreate" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyArray.EmptyOnCreate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyArray
+[ RUN      ] MyArray.EmptyOnCreate
+[       OK ] MyArray.EmptyOnCreate (0 ms)
+[----------] 1 test from MyArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyArray.EmptyOnCreate" end time: Dec 03 17:52 +07
+"MyArray.EmptyOnCreate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/91 Testing: MyArray.PushBackAndGet
+2/91 Test: MyArray.PushBackAndGet
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyArray.PushBackAndGet" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyArray.PushBackAndGet" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyArray.PushBackAndGet
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyArray
+[ RUN      ] MyArray.PushBackAndGet
+[       OK ] MyArray.PushBackAndGet (0 ms)
+[----------] 1 test from MyArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyArray.PushBackAndGet" end time: Dec 03 17:52 +07
+"MyArray.PushBackAndGet" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/91 Testing: MyArray.InsertAt
+3/91 Test: MyArray.InsertAt
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyArray.InsertAt" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyArray.InsertAt" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyArray.InsertAt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyArray
+[ RUN      ] MyArray.InsertAt
+[       OK ] MyArray.InsertAt (0 ms)
+[----------] 1 test from MyArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyArray.InsertAt" end time: Dec 03 17:52 +07
+"MyArray.InsertAt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/91 Testing: MyArray.RemoveAt
+4/91 Test: MyArray.RemoveAt
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyArray.RemoveAt" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyArray.RemoveAt" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyArray.RemoveAt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyArray
+[ RUN      ] MyArray.RemoveAt
+[       OK ] MyArray.RemoveAt (0 ms)
+[----------] 1 test from MyArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyArray.RemoveAt" end time: Dec 03 17:52 +07
+"MyArray.RemoveAt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/91 Testing: MyArray.RemoveByValue
+5/91 Test: MyArray.RemoveByValue
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyArray.RemoveByValue" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyArray.RemoveByValue" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyArray.RemoveByValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyArray
+[ RUN      ] MyArray.RemoveByValue
+[       OK ] MyArray.RemoveByValue (0 ms)
+[----------] 1 test from MyArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyArray.RemoveByValue" end time: Dec 03 17:52 +07
+"MyArray.RemoveByValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/91 Testing: MyArray.UpdateAt
+6/91 Test: MyArray.UpdateAt
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyArray.UpdateAt" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyArray.UpdateAt" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyArray.UpdateAt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyArray
+[ RUN      ] MyArray.UpdateAt
+[       OK ] MyArray.UpdateAt (0 ms)
+[----------] 1 test from MyArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyArray.UpdateAt" end time: Dec 03 17:52 +07
+"MyArray.UpdateAt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/91 Testing: MyArray.GetOutOfRange
+7/91 Test: MyArray.GetOutOfRange
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyArray.GetOutOfRange" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyArray.GetOutOfRange" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyArray.GetOutOfRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyArray
+[ RUN      ] MyArray.GetOutOfRange
+[       OK ] MyArray.GetOutOfRange (0 ms)
+[----------] 1 test from MyArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyArray.GetOutOfRange" end time: Dec 03 17:52 +07
+"MyArray.GetOutOfRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/91 Testing: MyArray.SetFromArray
+8/91 Test: MyArray.SetFromArray
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyArray.SetFromArray" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyArray.SetFromArray" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyArray.SetFromArray
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyArray
+[ RUN      ] MyArray.SetFromArray
+[       OK ] MyArray.SetFromArray (0 ms)
+[----------] 1 test from MyArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyArray.SetFromArray" end time: Dec 03 17:52 +07
+"MyArray.SetFromArray" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/91 Testing: MyArray.ManyPushes
+9/91 Test: MyArray.ManyPushes
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyArray.ManyPushes" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyArray.ManyPushes" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyArray.ManyPushes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyArray
+[ RUN      ] MyArray.ManyPushes
+[       OK ] MyArray.ManyPushes (0 ms)
+[----------] 1 test from MyArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyArray.ManyPushes" end time: Dec 03 17:52 +07
+"MyArray.ManyPushes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/91 Testing: MyArray.PrintSmoke
+10/91 Test: MyArray.PrintSmoke
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyArray.PrintSmoke" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyArray.PrintSmoke" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyArray.PrintSmoke
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyArray
+[ RUN      ] MyArray.PrintSmoke
+[       OK ] MyArray.PrintSmoke (0 ms)
+[----------] 1 test from MyArray (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyArray.PrintSmoke" end time: Dec 03 17:52 +07
+"MyArray.PrintSmoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/91 Testing: AVL.EmptyOnCreate
+11/91 Test: AVL.EmptyOnCreate
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.EmptyOnCreate" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.EmptyOnCreate" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.EmptyOnCreate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.EmptyOnCreate
+[       OK ] AVL.EmptyOnCreate (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.EmptyOnCreate" end time: Dec 03 17:52 +07
+"AVL.EmptyOnCreate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/91 Testing: AVL.InsertAndFind
+12/91 Test: AVL.InsertAndFind
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.InsertAndFind" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.InsertAndFind" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.InsertAndFind
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.InsertAndFind
+[       OK ] AVL.InsertAndFind (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.InsertAndFind" end time: Dec 03 17:52 +07
+"AVL.InsertAndFind" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/91 Testing: AVL.DuplicateInsert
+13/91 Test: AVL.DuplicateInsert
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.DuplicateInsert" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.DuplicateInsert" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.DuplicateInsert
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.DuplicateInsert
+[       OK ] AVL.DuplicateInsert (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.DuplicateInsert" end time: Dec 03 17:52 +07
+"AVL.DuplicateInsert" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/91 Testing: AVL.RotateRight
+14/91 Test: AVL.RotateRight
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.RotateRight" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.RotateRight" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.RotateRight
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.RotateRight
+[       OK ] AVL.RotateRight (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.RotateRight" end time: Dec 03 17:52 +07
+"AVL.RotateRight" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/91 Testing: AVL.RotateLeft
+15/91 Test: AVL.RotateLeft
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.RotateLeft" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.RotateLeft" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.RotateLeft
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.RotateLeft
+[       OK ] AVL.RotateLeft (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.RotateLeft" end time: Dec 03 17:52 +07
+"AVL.RotateLeft" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/91 Testing: AVL.RotateLR
+16/91 Test: AVL.RotateLR
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.RotateLR" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.RotateLR" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.RotateLR
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.RotateLR
+[       OK ] AVL.RotateLR (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.RotateLR" end time: Dec 03 17:52 +07
+"AVL.RotateLR" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/91 Testing: AVL.RotateRL
+17/91 Test: AVL.RotateRL
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.RotateRL" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.RotateRL" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.RotateRL
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.RotateRL
+[       OK ] AVL.RotateRL (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.RotateRL" end time: Dec 03 17:52 +07
+"AVL.RotateRL" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/91 Testing: AVL.SortedInsertBalanced
+18/91 Test: AVL.SortedInsertBalanced
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.SortedInsertBalanced" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.SortedInsertBalanced" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.SortedInsertBalanced
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.SortedInsertBalanced
+[       OK ] AVL.SortedInsertBalanced (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.SortedInsertBalanced" end time: Dec 03 17:52 +07
+"AVL.SortedInsertBalanced" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/91 Testing: AVL.RemoveLeaf
+19/91 Test: AVL.RemoveLeaf
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.RemoveLeaf" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.RemoveLeaf" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.RemoveLeaf
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.RemoveLeaf
+[       OK ] AVL.RemoveLeaf (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.RemoveLeaf" end time: Dec 03 17:52 +07
+"AVL.RemoveLeaf" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/91 Testing: AVL.RemoveOneChild
+20/91 Test: AVL.RemoveOneChild
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.RemoveOneChild" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.RemoveOneChild" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.RemoveOneChild
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.RemoveOneChild
+[       OK ] AVL.RemoveOneChild (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.RemoveOneChild" end time: Dec 03 17:52 +07
+"AVL.RemoveOneChild" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/91 Testing: AVL.RemoveTwoChildren
+21/91 Test: AVL.RemoveTwoChildren
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.RemoveTwoChildren" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.RemoveTwoChildren" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.RemoveTwoChildren
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.RemoveTwoChildren
+[       OK ] AVL.RemoveTwoChildren (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.RemoveTwoChildren" end time: Dec 03 17:52 +07
+"AVL.RemoveTwoChildren" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/91 Testing: AVL.RemoveNonExistent
+22/91 Test: AVL.RemoveNonExistent
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.RemoveNonExistent" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.RemoveNonExistent" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.RemoveNonExistent
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.RemoveNonExistent
+[       OK ] AVL.RemoveNonExistent (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.RemoveNonExistent" end time: Dec 03 17:52 +07
+"AVL.RemoveNonExistent" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/91 Testing: AVL.RemoveFromEmpty
+23/91 Test: AVL.RemoveFromEmpty
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.RemoveFromEmpty" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.RemoveFromEmpty" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.RemoveFromEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.RemoveFromEmpty
+[       OK ] AVL.RemoveFromEmpty (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.RemoveFromEmpty" end time: Dec 03 17:52 +07
+"AVL.RemoveFromEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/91 Testing: AVL.RemoveAll
+24/91 Test: AVL.RemoveAll
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.RemoveAll" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.RemoveAll" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.RemoveAll
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.RemoveAll
+[       OK ] AVL.RemoveAll (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.RemoveAll" end time: Dec 03 17:52 +07
+"AVL.RemoveAll" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/91 Testing: AVL.PrintSmoke
+25/91 Test: AVL.PrintSmoke
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.PrintSmoke" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.PrintSmoke" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.PrintSmoke
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.PrintSmoke
+[       OK ] AVL.PrintSmoke (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.PrintSmoke" end time: Dec 03 17:52 +07
+"AVL.PrintSmoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/91 Testing: AVL.BinarySerialization
+26/91 Test: AVL.BinarySerialization
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.BinarySerialization" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.BinarySerialization" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.BinarySerialization
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.BinarySerialization
+[       OK ] AVL.BinarySerialization (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.BinarySerialization" end time: Dec 03 17:52 +07
+"AVL.BinarySerialization" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/91 Testing: AVL.BinarySerializationEmpty
+27/91 Test: AVL.BinarySerializationEmpty
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=AVL.BinarySerializationEmpty" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"AVL.BinarySerializationEmpty" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AVL.BinarySerializationEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AVL
+[ RUN      ] AVL.BinarySerializationEmpty
+[       OK ] AVL.BinarySerializationEmpty (0 ms)
+[----------] 1 test from AVL (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AVL.BinarySerializationEmpty" end time: Dec 03 17:52 +07
+"AVL.BinarySerializationEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/91 Testing: Doubly.EmptyOnCreate
+28/91 Test: Doubly.EmptyOnCreate
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.EmptyOnCreate" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.EmptyOnCreate" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.EmptyOnCreate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.EmptyOnCreate
+[       OK ] Doubly.EmptyOnCreate (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.EmptyOnCreate" end time: Dec 03 17:52 +07
+"Doubly.EmptyOnCreate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/91 Testing: Doubly.PushFrontBack
+29/91 Test: Doubly.PushFrontBack
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.PushFrontBack" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.PushFrontBack" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.PushFrontBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.PushFrontBack
+[       OK ] Doubly.PushFrontBack (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.PushFrontBack" end time: Dec 03 17:52 +07
+"Doubly.PushFrontBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/91 Testing: Doubly.InsertBeforeAfterAt
+30/91 Test: Doubly.InsertBeforeAfterAt
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.InsertBeforeAfterAt" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.InsertBeforeAfterAt" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.InsertBeforeAfterAt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.InsertBeforeAfterAt
+[       OK ] Doubly.InsertBeforeAfterAt (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.InsertBeforeAfterAt" end time: Dec 03 17:52 +07
+"Doubly.InsertBeforeAfterAt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/91 Testing: Doubly.InsertAtOutOfRange
+31/91 Test: Doubly.InsertAtOutOfRange
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.InsertAtOutOfRange" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.InsertAtOutOfRange" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.InsertAtOutOfRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.InsertAtOutOfRange
+[       OK ] Doubly.InsertAtOutOfRange (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.InsertAtOutOfRange" end time: Dec 03 17:52 +07
+"Doubly.InsertAtOutOfRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/91 Testing: Doubly.InsertBeforeAfterValue
+32/91 Test: Doubly.InsertBeforeAfterValue
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.InsertBeforeAfterValue" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.InsertBeforeAfterValue" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.InsertBeforeAfterValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.InsertBeforeAfterValue
+[       OK ] Doubly.InsertBeforeAfterValue (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.InsertBeforeAfterValue" end time: Dec 03 17:52 +07
+"Doubly.InsertBeforeAfterValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/91 Testing: Doubly.PopFrontBack
+33/91 Test: Doubly.PopFrontBack
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.PopFrontBack" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.PopFrontBack" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.PopFrontBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.PopFrontBack
+[       OK ] Doubly.PopFrontBack (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.PopFrontBack" end time: Dec 03 17:52 +07
+"Doubly.PopFrontBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/91 Testing: Doubly.RemoveAt
+34/91 Test: Doubly.RemoveAt
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.RemoveAt" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.RemoveAt" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.RemoveAt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.RemoveAt
+[       OK ] Doubly.RemoveAt (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.RemoveAt" end time: Dec 03 17:52 +07
+"Doubly.RemoveAt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/91 Testing: Doubly.RemoveByValue
+35/91 Test: Doubly.RemoveByValue
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.RemoveByValue" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.RemoveByValue" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.RemoveByValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.RemoveByValue
+[       OK ] Doubly.RemoveByValue (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.RemoveByValue" end time: Dec 03 17:52 +07
+"Doubly.RemoveByValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/91 Testing: Doubly.RemoveAllByValue
+36/91 Test: Doubly.RemoveAllByValue
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.RemoveAllByValue" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.RemoveAllByValue" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.RemoveAllByValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.RemoveAllByValue
+[       OK ] Doubly.RemoveAllByValue (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.RemoveAllByValue" end time: Dec 03 17:52 +07
+"Doubly.RemoveAllByValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/91 Testing: Doubly.RemoveBeforeAfterValue
+37/91 Test: Doubly.RemoveBeforeAfterValue
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.RemoveBeforeAfterValue" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.RemoveBeforeAfterValue" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.RemoveBeforeAfterValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.RemoveBeforeAfterValue
+[       OK ] Doubly.RemoveBeforeAfterValue (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.RemoveBeforeAfterValue" end time: Dec 03 17:52 +07
+"Doubly.RemoveBeforeAfterValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/91 Testing: Doubly.FindAndGetBack
+38/91 Test: Doubly.FindAndGetBack
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.FindAndGetBack" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.FindAndGetBack" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.FindAndGetBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.FindAndGetBack
+[       OK ] Doubly.FindAndGetBack (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.FindAndGetBack" end time: Dec 03 17:52 +07
+"Doubly.FindAndGetBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/91 Testing: Doubly.SetData
+39/91 Test: Doubly.SetData
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.SetData" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.SetData" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.SetData
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.SetData
+[       OK ] Doubly.SetData (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.SetData" end time: Dec 03 17:52 +07
+"Doubly.SetData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/91 Testing: Doubly.PrintSmoke
+40/91 Test: Doubly.PrintSmoke
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.PrintSmoke" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.PrintSmoke" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.PrintSmoke
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.PrintSmoke
+[       OK ] Doubly.PrintSmoke (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.PrintSmoke" end time: Dec 03 17:52 +07
+"Doubly.PrintSmoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/91 Testing: Doubly.DuplicatesEmptyStrings
+41/91 Test: Doubly.DuplicatesEmptyStrings
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.DuplicatesEmptyStrings" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.DuplicatesEmptyStrings" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.DuplicatesEmptyStrings
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.DuplicatesEmptyStrings
+[       OK ] Doubly.DuplicatesEmptyStrings (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.DuplicatesEmptyStrings" end time: Dec 03 17:52 +07
+"Doubly.DuplicatesEmptyStrings" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/91 Testing: Doubly.CoverMiddleOperations
+42/91 Test: Doubly.CoverMiddleOperations
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.CoverMiddleOperations" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.CoverMiddleOperations" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.CoverMiddleOperations
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.CoverMiddleOperations
+[       OK ] Doubly.CoverMiddleOperations (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.CoverMiddleOperations" end time: Dec 03 17:52 +07
+"Doubly.CoverMiddleOperations" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/91 Testing: Doubly.TextSerialization
+43/91 Test: Doubly.TextSerialization
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.TextSerialization" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.TextSerialization" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.TextSerialization
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.TextSerialization
+[       OK ] Doubly.TextSerialization (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.TextSerialization" end time: Dec 03 17:52 +07
+"Doubly.TextSerialization" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/91 Testing: Doubly.TextSerializationEmpty
+44/91 Test: Doubly.TextSerializationEmpty
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Doubly.TextSerializationEmpty" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Doubly.TextSerializationEmpty" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Doubly.TextSerializationEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Doubly
+[ RUN      ] Doubly.TextSerializationEmpty
+[       OK ] Doubly.TextSerializationEmpty (0 ms)
+[----------] 1 test from Doubly (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Doubly.TextSerializationEmpty" end time: Dec 03 17:52 +07
+"Doubly.TextSerializationEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/91 Testing: Forward.EmptyOnCreate
+45/91 Test: Forward.EmptyOnCreate
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.EmptyOnCreate" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.EmptyOnCreate" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.EmptyOnCreate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.EmptyOnCreate
+[       OK ] Forward.EmptyOnCreate (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.EmptyOnCreate" end time: Dec 03 17:52 +07
+"Forward.EmptyOnCreate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/91 Testing: Forward.PushFrontBack
+46/91 Test: Forward.PushFrontBack
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.PushFrontBack" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.PushFrontBack" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.PushFrontBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.PushFrontBack
+[       OK ] Forward.PushFrontBack (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.PushFrontBack" end time: Dec 03 17:52 +07
+"Forward.PushFrontBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/91 Testing: Forward.InsertBeforeAfterAt
+47/91 Test: Forward.InsertBeforeAfterAt
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.InsertBeforeAfterAt" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.InsertBeforeAfterAt" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.InsertBeforeAfterAt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.InsertBeforeAfterAt
+[       OK ] Forward.InsertBeforeAfterAt (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.InsertBeforeAfterAt" end time: Dec 03 17:52 +07
+"Forward.InsertBeforeAfterAt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/91 Testing: Forward.InsertAtOutOfRange
+48/91 Test: Forward.InsertAtOutOfRange
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.InsertAtOutOfRange" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.InsertAtOutOfRange" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.InsertAtOutOfRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.InsertAtOutOfRange
+[       OK ] Forward.InsertAtOutOfRange (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.InsertAtOutOfRange" end time: Dec 03 17:52 +07
+"Forward.InsertAtOutOfRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/91 Testing: Forward.InsertBeforeAfterValue
+49/91 Test: Forward.InsertBeforeAfterValue
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.InsertBeforeAfterValue" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.InsertBeforeAfterValue" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.InsertBeforeAfterValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.InsertBeforeAfterValue
+[       OK ] Forward.InsertBeforeAfterValue (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.InsertBeforeAfterValue" end time: Dec 03 17:52 +07
+"Forward.InsertBeforeAfterValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/91 Testing: Forward.PopFrontBack
+50/91 Test: Forward.PopFrontBack
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.PopFrontBack" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.PopFrontBack" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.PopFrontBack
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.PopFrontBack
+[       OK ] Forward.PopFrontBack (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.PopFrontBack" end time: Dec 03 17:52 +07
+"Forward.PopFrontBack" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/91 Testing: Forward.RemoveAt
+51/91 Test: Forward.RemoveAt
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.RemoveAt" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.RemoveAt" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.RemoveAt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.RemoveAt
+[       OK ] Forward.RemoveAt (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.RemoveAt" end time: Dec 03 17:52 +07
+"Forward.RemoveAt" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/91 Testing: Forward.RemoveByValue
+52/91 Test: Forward.RemoveByValue
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.RemoveByValue" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.RemoveByValue" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.RemoveByValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.RemoveByValue
+[       OK ] Forward.RemoveByValue (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.RemoveByValue" end time: Dec 03 17:52 +07
+"Forward.RemoveByValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/91 Testing: Forward.RemoveAllByValue
+53/91 Test: Forward.RemoveAllByValue
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.RemoveAllByValue" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.RemoveAllByValue" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.RemoveAllByValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.RemoveAllByValue
+[       OK ] Forward.RemoveAllByValue (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.RemoveAllByValue" end time: Dec 03 17:52 +07
+"Forward.RemoveAllByValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/91 Testing: Forward.RemoveBeforeAfterValue
+54/91 Test: Forward.RemoveBeforeAfterValue
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.RemoveBeforeAfterValue" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.RemoveBeforeAfterValue" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.RemoveBeforeAfterValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.RemoveBeforeAfterValue
+[       OK ] Forward.RemoveBeforeAfterValue (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.RemoveBeforeAfterValue" end time: Dec 03 17:52 +07
+"Forward.RemoveBeforeAfterValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/91 Testing: Forward.SetDataAndFind
+55/91 Test: Forward.SetDataAndFind
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.SetDataAndFind" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.SetDataAndFind" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.SetDataAndFind
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.SetDataAndFind
+[       OK ] Forward.SetDataAndFind (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.SetDataAndFind" end time: Dec 03 17:52 +07
+"Forward.SetDataAndFind" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/91 Testing: Forward.PrintSmoke
+56/91 Test: Forward.PrintSmoke
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.PrintSmoke" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.PrintSmoke" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.PrintSmoke
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.PrintSmoke
+[       OK ] Forward.PrintSmoke (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.PrintSmoke" end time: Dec 03 17:52 +07
+"Forward.PrintSmoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+57/91 Testing: Forward.BinarySerialization
+57/91 Test: Forward.BinarySerialization
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.BinarySerialization" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.BinarySerialization" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.BinarySerialization
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.BinarySerialization
+[       OK ] Forward.BinarySerialization (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.BinarySerialization" end time: Dec 03 17:52 +07
+"Forward.BinarySerialization" time elapsed: 00:00:00
+----------------------------------------------------------
+
+58/91 Testing: Forward.BinarySerializationEmpty
+58/91 Test: Forward.BinarySerializationEmpty
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Forward.BinarySerializationEmpty" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Forward.BinarySerializationEmpty" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Forward.BinarySerializationEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Forward
+[ RUN      ] Forward.BinarySerializationEmpty
+[       OK ] Forward.BinarySerializationEmpty (0 ms)
+[----------] 1 test from Forward (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Forward.BinarySerializationEmpty" end time: Dec 03 17:52 +07
+"Forward.BinarySerializationEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/91 Testing: MyHash.EmptyOnCreate
+59/91 Test: MyHash.EmptyOnCreate
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.EmptyOnCreate" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.EmptyOnCreate" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.EmptyOnCreate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.EmptyOnCreate
+[       OK ] MyHash.EmptyOnCreate (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.EmptyOnCreate" end time: Dec 03 17:52 +07
+"MyHash.EmptyOnCreate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+60/91 Testing: MyHash.InsertGetLinear
+60/91 Test: MyHash.InsertGetLinear
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.InsertGetLinear" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.InsertGetLinear" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.InsertGetLinear
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.InsertGetLinear
+[       OK ] MyHash.InsertGetLinear (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.InsertGetLinear" end time: Dec 03 17:52 +07
+"MyHash.InsertGetLinear" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/91 Testing: MyHash.InsertGetDouble
+61/91 Test: MyHash.InsertGetDouble
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.InsertGetDouble" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.InsertGetDouble" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.InsertGetDouble
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.InsertGetDouble
+[       OK ] MyHash.InsertGetDouble (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.InsertGetDouble" end time: Dec 03 17:52 +07
+"MyHash.InsertGetDouble" time elapsed: 00:00:00
+----------------------------------------------------------
+
+62/91 Testing: MyHash.OverwriteValue
+62/91 Test: MyHash.OverwriteValue
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.OverwriteValue" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.OverwriteValue" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.OverwriteValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.OverwriteValue
+[       OK ] MyHash.OverwriteValue (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.OverwriteValue" end time: Dec 03 17:52 +07
+"MyHash.OverwriteValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+63/91 Testing: MyHash.RemoveLinear
+63/91 Test: MyHash.RemoveLinear
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.RemoveLinear" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.RemoveLinear" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.RemoveLinear
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.RemoveLinear
+[       OK ] MyHash.RemoveLinear (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.RemoveLinear" end time: Dec 03 17:52 +07
+"MyHash.RemoveLinear" time elapsed: 00:00:00
+----------------------------------------------------------
+
+64/91 Testing: MyHash.RemoveDouble
+64/91 Test: MyHash.RemoveDouble
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.RemoveDouble" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.RemoveDouble" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.RemoveDouble
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.RemoveDouble
+[       OK ] MyHash.RemoveDouble (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.RemoveDouble" end time: Dec 03 17:52 +07
+"MyHash.RemoveDouble" time elapsed: 00:00:00
+----------------------------------------------------------
+
+65/91 Testing: MyHash.CollisionsTracked
+65/91 Test: MyHash.CollisionsTracked
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.CollisionsTracked" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.CollisionsTracked" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.CollisionsTracked
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.CollisionsTracked
+[       OK ] MyHash.CollisionsTracked (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.CollisionsTracked" end time: Dec 03 17:52 +07
+"MyHash.CollisionsTracked" time elapsed: 00:00:00
+----------------------------------------------------------
+
+66/91 Testing: MyHash.GetAllKeys
+66/91 Test: MyHash.GetAllKeys
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.GetAllKeys" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.GetAllKeys" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.GetAllKeys
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.GetAllKeys
+[       OK ] MyHash.GetAllKeys (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.GetAllKeys" end time: Dec 03 17:52 +07
+"MyHash.GetAllKeys" time elapsed: 00:00:00
+----------------------------------------------------------
+
+67/91 Testing: MyHash.CountSubordinates
+67/91 Test: MyHash.CountSubordinates
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.CountSubordinates" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.CountSubordinates" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.CountSubordinates
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.CountSubordinates
+[       OK ] MyHash.CountSubordinates (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.CountSubordinates" end time: Dec 03 17:52 +07
+"MyHash.CountSubordinates" time elapsed: 00:00:00
+----------------------------------------------------------
+
+68/91 Testing: MyHash.PrintAllCountsSmoke
+68/91 Test: MyHash.PrintAllCountsSmoke
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.PrintAllCountsSmoke" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.PrintAllCountsSmoke" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.PrintAllCountsSmoke
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.PrintAllCountsSmoke
+[       OK ] MyHash.PrintAllCountsSmoke (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.PrintAllCountsSmoke" end time: Dec 03 17:52 +07
+"MyHash.PrintAllCountsSmoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+69/91 Testing: MyHash.SaveLoadLinear
+69/91 Test: MyHash.SaveLoadLinear
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.SaveLoadLinear" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.SaveLoadLinear" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.SaveLoadLinear
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.SaveLoadLinear
+[       OK ] MyHash.SaveLoadLinear (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.SaveLoadLinear" end time: Dec 03 17:52 +07
+"MyHash.SaveLoadLinear" time elapsed: 00:00:00
+----------------------------------------------------------
+
+70/91 Testing: MyHash.SaveLoadDouble
+70/91 Test: MyHash.SaveLoadDouble
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.SaveLoadDouble" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.SaveLoadDouble" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.SaveLoadDouble
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.SaveLoadDouble
+[       OK ] MyHash.SaveLoadDouble (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.SaveLoadDouble" end time: Dec 03 17:52 +07
+"MyHash.SaveLoadDouble" time elapsed: 00:00:00
+----------------------------------------------------------
+
+71/91 Testing: MyHash.LoadMissingNoThrow
+71/91 Test: MyHash.LoadMissingNoThrow
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.LoadMissingNoThrow" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.LoadMissingNoThrow" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.LoadMissingNoThrow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.LoadMissingNoThrow
+[       OK ] MyHash.LoadMissingNoThrow (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.LoadMissingNoThrow" end time: Dec 03 17:52 +07
+"MyHash.LoadMissingNoThrow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+72/91 Testing: MyHash.RunAnalysisCoverage
+72/91 Test: MyHash.RunAnalysisCoverage
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyHash.RunAnalysisCoverage" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyHash.RunAnalysisCoverage" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyHash.RunAnalysisCoverage
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyHash
+[ RUN      ] MyHash.RunAnalysisCoverage
+[       OK ] MyHash.RunAnalysisCoverage (0 ms)
+[----------] 1 test from MyHash (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyHash.RunAnalysisCoverage" end time: Dec 03 17:52 +07
+"MyHash.RunAnalysisCoverage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+73/91 Testing: Huffman.EmptyText
+73/91 Test: Huffman.EmptyText
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Huffman.EmptyText" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Huffman.EmptyText" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Huffman.EmptyText
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Huffman
+[ RUN      ] Huffman.EmptyText
+[       OK ] Huffman.EmptyText (0 ms)
+[----------] 1 test from Huffman (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Huffman.EmptyText" end time: Dec 03 17:52 +07
+"Huffman.EmptyText" time elapsed: 00:00:00
+----------------------------------------------------------
+
+74/91 Testing: Huffman.SingleChar
+74/91 Test: Huffman.SingleChar
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Huffman.SingleChar" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Huffman.SingleChar" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Huffman.SingleChar
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Huffman
+[ RUN      ] Huffman.SingleChar
+[       OK ] Huffman.SingleChar (0 ms)
+[----------] 1 test from Huffman (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Huffman.SingleChar" end time: Dec 03 17:52 +07
+"Huffman.SingleChar" time elapsed: 00:00:00
+----------------------------------------------------------
+
+75/91 Testing: Huffman.RoundTripSimple
+75/91 Test: Huffman.RoundTripSimple
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Huffman.RoundTripSimple" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Huffman.RoundTripSimple" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Huffman.RoundTripSimple
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Huffman
+[ RUN      ] Huffman.RoundTripSimple
+[       OK ] Huffman.RoundTripSimple (0 ms)
+[----------] 1 test from Huffman (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Huffman.RoundTripSimple" end time: Dec 03 17:52 +07
+"Huffman.RoundTripSimple" time elapsed: 00:00:00
+----------------------------------------------------------
+
+76/91 Testing: Huffman.RoundTripWithSpaces
+76/91 Test: Huffman.RoundTripWithSpaces
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Huffman.RoundTripWithSpaces" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Huffman.RoundTripWithSpaces" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Huffman.RoundTripWithSpaces
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Huffman
+[ RUN      ] Huffman.RoundTripWithSpaces
+[       OK ] Huffman.RoundTripWithSpaces (0 ms)
+[----------] 1 test from Huffman (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Huffman.RoundTripWithSpaces" end time: Dec 03 17:52 +07
+"Huffman.RoundTripWithSpaces" time elapsed: 00:00:00
+----------------------------------------------------------
+
+77/91 Testing: Huffman.RoundTripAlphabet
+77/91 Test: Huffman.RoundTripAlphabet
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Huffman.RoundTripAlphabet" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Huffman.RoundTripAlphabet" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Huffman.RoundTripAlphabet
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Huffman
+[ RUN      ] Huffman.RoundTripAlphabet
+[       OK ] Huffman.RoundTripAlphabet (0 ms)
+[----------] 1 test from Huffman (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Huffman.RoundTripAlphabet" end time: Dec 03 17:52 +07
+"Huffman.RoundTripAlphabet" time elapsed: 00:00:00
+----------------------------------------------------------
+
+78/91 Testing: Huffman.PrintTableSmoke
+78/91 Test: Huffman.PrintTableSmoke
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Huffman.PrintTableSmoke" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Huffman.PrintTableSmoke" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Huffman.PrintTableSmoke
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Huffman
+[ RUN      ] Huffman.PrintTableSmoke
+[       OK ] Huffman.PrintTableSmoke (0 ms)
+[----------] 1 test from Huffman (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Huffman.PrintTableSmoke" end time: Dec 03 17:52 +07
+"Huffman.PrintTableSmoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+79/91 Testing: Huffman.Rebuild
+79/91 Test: Huffman.Rebuild
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=Huffman.Rebuild" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"Huffman.Rebuild" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Huffman.Rebuild
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Huffman
+[ RUN      ] Huffman.Rebuild
+[       OK ] Huffman.Rebuild (0 ms)
+[----------] 1 test from Huffman (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Huffman.Rebuild" end time: Dec 03 17:52 +07
+"Huffman.Rebuild" time elapsed: 00:00:00
+----------------------------------------------------------
+
+80/91 Testing: MyQueue.EmptyOnCreate
+80/91 Test: MyQueue.EmptyOnCreate
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyQueue.EmptyOnCreate" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyQueue.EmptyOnCreate" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyQueue.EmptyOnCreate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyQueue
+[ RUN      ] MyQueue.EmptyOnCreate
+[       OK ] MyQueue.EmptyOnCreate (0 ms)
+[----------] 1 test from MyQueue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyQueue.EmptyOnCreate" end time: Dec 03 17:52 +07
+"MyQueue.EmptyOnCreate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+81/91 Testing: MyQueue.PushPop
+81/91 Test: MyQueue.PushPop
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyQueue.PushPop" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyQueue.PushPop" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyQueue.PushPop
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyQueue
+[ RUN      ] MyQueue.PushPop
+[       OK ] MyQueue.PushPop (0 ms)
+[----------] 1 test from MyQueue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyQueue.PushPop" end time: Dec 03 17:52 +07
+"MyQueue.PushPop" time elapsed: 00:00:00
+----------------------------------------------------------
+
+82/91 Testing: MyQueue.PopEmptyThrows
+82/91 Test: MyQueue.PopEmptyThrows
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyQueue.PopEmptyThrows" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyQueue.PopEmptyThrows" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyQueue.PopEmptyThrows
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyQueue
+[ RUN      ] MyQueue.PopEmptyThrows
+[       OK ] MyQueue.PopEmptyThrows (0 ms)
+[----------] 1 test from MyQueue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyQueue.PopEmptyThrows" end time: Dec 03 17:52 +07
+"MyQueue.PopEmptyThrows" time elapsed: 00:00:00
+----------------------------------------------------------
+
+83/91 Testing: MyQueue.FifoOrder
+83/91 Test: MyQueue.FifoOrder
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyQueue.FifoOrder" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyQueue.FifoOrder" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyQueue.FifoOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyQueue
+[ RUN      ] MyQueue.FifoOrder
+[       OK ] MyQueue.FifoOrder (0 ms)
+[----------] 1 test from MyQueue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyQueue.FifoOrder" end time: Dec 03 17:52 +07
+"MyQueue.FifoOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+84/91 Testing: MyQueue.PrintSmoke
+84/91 Test: MyQueue.PrintSmoke
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyQueue.PrintSmoke" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyQueue.PrintSmoke" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyQueue.PrintSmoke
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyQueue
+[ RUN      ] MyQueue.PrintSmoke
+[       OK ] MyQueue.PrintSmoke (0 ms)
+[----------] 1 test from MyQueue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyQueue.PrintSmoke" end time: Dec 03 17:52 +07
+"MyQueue.PrintSmoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+85/91 Testing: MyQueue.TextSerialization
+85/91 Test: MyQueue.TextSerialization
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyQueue.TextSerialization" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyQueue.TextSerialization" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyQueue.TextSerialization
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyQueue
+[ RUN      ] MyQueue.TextSerialization
+[       OK ] MyQueue.TextSerialization (0 ms)
+[----------] 1 test from MyQueue (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyQueue.TextSerialization" end time: Dec 03 17:52 +07
+"MyQueue.TextSerialization" time elapsed: 00:00:00
+----------------------------------------------------------
+
+86/91 Testing: MyStack.EmptyOnCreate
+86/91 Test: MyStack.EmptyOnCreate
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyStack.EmptyOnCreate" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyStack.EmptyOnCreate" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyStack.EmptyOnCreate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyStack
+[ RUN      ] MyStack.EmptyOnCreate
+[       OK ] MyStack.EmptyOnCreate (0 ms)
+[----------] 1 test from MyStack (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyStack.EmptyOnCreate" end time: Dec 03 17:52 +07
+"MyStack.EmptyOnCreate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+87/91 Testing: MyStack.PushPop
+87/91 Test: MyStack.PushPop
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyStack.PushPop" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyStack.PushPop" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyStack.PushPop
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyStack
+[ RUN      ] MyStack.PushPop
+[       OK ] MyStack.PushPop (0 ms)
+[----------] 1 test from MyStack (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyStack.PushPop" end time: Dec 03 17:52 +07
+"MyStack.PushPop" time elapsed: 00:00:00
+----------------------------------------------------------
+
+88/91 Testing: MyStack.PopEmptyThrows
+88/91 Test: MyStack.PopEmptyThrows
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyStack.PopEmptyThrows" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyStack.PopEmptyThrows" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyStack.PopEmptyThrows
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyStack
+[ RUN      ] MyStack.PopEmptyThrows
+[       OK ] MyStack.PopEmptyThrows (0 ms)
+[----------] 1 test from MyStack (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyStack.PopEmptyThrows" end time: Dec 03 17:52 +07
+"MyStack.PopEmptyThrows" time elapsed: 00:00:00
+----------------------------------------------------------
+
+89/91 Testing: MyStack.LifoOrder
+89/91 Test: MyStack.LifoOrder
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyStack.LifoOrder" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyStack.LifoOrder" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyStack.LifoOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyStack
+[ RUN      ] MyStack.LifoOrder
+[       OK ] MyStack.LifoOrder (0 ms)
+[----------] 1 test from MyStack (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyStack.LifoOrder" end time: Dec 03 17:52 +07
+"MyStack.LifoOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+90/91 Testing: MyStack.PrintSmoke
+90/91 Test: MyStack.PrintSmoke
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyStack.PrintSmoke" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyStack.PrintSmoke" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyStack.PrintSmoke
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyStack
+[ RUN      ] MyStack.PrintSmoke
+[       OK ] MyStack.PrintSmoke (0 ms)
+[----------] 1 test from MyStack (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyStack.PrintSmoke" end time: Dec 03 17:52 +07
+"MyStack.PrintSmoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+91/91 Testing: MyStack.TextSerialization
+91/91 Test: MyStack.TextSerialization
+Command: "/home/arinagorskaya01/lab3/build/lr3_tests" "--gtest_filter=MyStack.TextSerialization" "--gtest_also_run_disabled_tests"
+Directory: /home/arinagorskaya01/lab3/build
+"MyStack.TextSerialization" start time: Dec 03 17:52 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/arinagorskaya01/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = MyStack.TextSerialization
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MyStack
+[ RUN      ] MyStack.TextSerialization
+[       OK ] MyStack.TextSerialization (0 ms)
+[----------] 1 test from MyStack (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MyStack.TextSerialization" end time: Dec 03 17:52 +07
+"MyStack.TextSerialization" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 03 17:52 +07
