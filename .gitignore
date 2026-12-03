@@ -1,0 +1,5 @@
+# Для C++
+build/
+coverage_html/
+*.o
+*.bin
